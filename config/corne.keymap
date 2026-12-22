@@ -180,8 +180,15 @@
         };
 
         VoiceDictation {
-            bindings = <&kp LC(LS(F20))>;
+            bindings = <&kp LC(LA(D))>;
             key-positions = <1 2 3>;
+            timeout-ms = <50>;
+            layers = <0>;
+        };
+
+        VoiceDictationCancel {
+            bindings = <&kp LC(LA(E))>;
+            key-positions = <1 2>;
             timeout-ms = <50>;
             layers = <0>;
         };
