@@ -156,12 +156,6 @@
             layers = <0>;
         };
 
-        Scroll_MB5 {
-            bindings = <&mkp MB5>;
-            key-positions = <2 13>;
-            layers = <0>;
-        };
-
         Ctril_LClick {
             bindings = <&Ctrl_LeftMouseClick>;
             key-positions = <13 22>;
