@@ -139,13 +139,13 @@
         };
 
         NextTab {
-            bindings = <&kp LC(TAB)>;
+            bindings = <&kp LC(PAGE_DOWN)>;
             key-positions = <13 12>;
             layers = <0>;
         };
 
         PreviousTab {
-            bindings = <&kp LC(LS(TAB))>;
+            bindings = <&kp LC(PAGE_UP)>;
             key-positions = <11 12>;
             layers = <0>;
         };
